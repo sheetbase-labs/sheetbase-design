@@ -270,19 +270,9 @@ Use:
 - **Inter** for interface text, metadata, tables, and scientific data;
 - monospace only for code, machine-readable values, or alignment-sensitive identifiers.
 
-Typical product scale:
-
-| Role | Size | Weight |
-|---|---:|---:|
-| Page title | 24px | 650 |
-| Record title | 20px | 650 |
-| Section title | 16px | 600 |
-| Component title | 14px | 600 |
-| Body | 14px | 400 |
-| Data | 13px | 400 |
-| Label | 12px | 500 |
-| Metadata | 12px | 400 |
-| Micro label | 10px | 600 |
+Use the consuming application’s canonical `docs/knowledge/DESIGN.md` typography
+roles and shared components for exact sizes, weights and line heights. Do not
+maintain a competing type scale here.
 
 Rules:
 
@@ -347,44 +337,16 @@ Do not use:
 - glow;
 - glass effects.
 
-## Spacing
+## Spacing, radius and density
 
-Use a 4px base grid.
+Use the consuming application’s canonical `docs/knowledge/DESIGN.md` and shared
+component variants for exact spacing, radii, row heights and control sizes.
+Choose compact or comfortable variants for the actual working context; do not
+reinterpret a compact recommendation as a different global component default.
 
-Preferred gaps:
-- 4px tightly related;
-- 8px controls in a group;
-- 12px compact content group;
-- 16px component padding;
-- 24px major section;
-- 32px large document break.
-
-In working product UI, 40px+ empty vertical gaps should be rare.
-
-## Radius
-
-Use restrained radii:
-
-- 4–5px small elements;
-- 7px controls;
-- 8px panels;
-- 12px larger dialogs;
-- pill radius only for true chips/status tags.
-
-Do not round every surface into a soft SaaS card.
-
-## Density
-
-Compact is the default.
-
-Typical:
-- row 28–32px;
-- control 32px;
-- comfortable control 36px;
-- toolbar 36–40px;
-- app header ~44px.
-
-Do not enlarge components merely to make a screen feel polished.
+Achieve density through alignment, grouping and progressive disclosure before
+reducing text or targets. Keep toolbars shallow and give scientific work the
+available space. Do not enlarge components merely to make a screen feel polished.
 
 ---
 
