@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><style>
+    .sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);
+      border:1px solid color-mix(in srgb,currentColor 50%,transparent);
+      border-radius:2px;box-sizing:border-box;overflow:hidden}
+    @keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}
+    html.sc-dc-streaming .sc-placeholder,
+    html.sc-dc-streaming .sc-interp.sc-missing{position:relative;
+      background:color-mix(in srgb,currentColor 5%,transparent);
+      border-color:transparent}
+    html.sc-dc-streaming .sc-placeholder::before,
+    html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';
+      position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);
+      background-size:400% 100%;animation:sc-shine 1.4s ease infinite}
+    html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,
+    html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;
+      background:color-mix(in srgb,currentColor 8%,transparent)}
+    .sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;
+      color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}
+    .sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;
+      vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);
+      border-radius:2px;box-sizing:border-box;color:transparent;
+      user-select:none}
+    .sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;
+      color:color-mix(in srgb,currentColor 50%,transparent);
+      background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;
+      padding:0 3px}
+    .sc-host.sc-has-error{position:relative}
+    .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
+      padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
+      border-radius:4px;white-space:pre-wrap;pointer-events:none}
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+       in sync until dc-runtime regains a build step. */
+    @media print {
+      @page { margin: 0.5cm; }
+      figure, table { break-inside: avoid; }
+      #dc-root, #dc-root > .sc-host { height: auto; }
+      *, *::before, *::after {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+        backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+        animation-delay: -99s !important; animation-duration: .001s !important;
+        animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+        animation-play-state: running !important; transition-duration: 0s !important;
+      }
+    }
+  </style>
+<meta charset="utf-8">
+<title>Evidence on phone</title>
+<style>x-dc{display:none!important}</style>
+<link rel="stylesheet" href="../ds/sheetbase/components/bundle.css">
+
+<style data-dc-tpl="3">
+body{margin:0;background:var(--bg)}
+
+</style><link rel="stylesheet" href="../fonts/inter/400.css"><link rel="stylesheet" href="../fonts/inter/500.css"><link rel="stylesheet" href="../fonts/inter/600.css"><link rel="stylesheet" href="../fonts/instrument-sans/500.css"><link rel="stylesheet" href="../fonts/instrument-sans/600.css"><link rel="stylesheet" href="../fonts/jetbrains-mono/400.css"><link rel="stylesheet" href="../fonts/jetbrains-mono/500.css"><style>.sb-toolbar{position:fixed;right:12px;bottom:12px;z-index:9999;font:12px system-ui;background:#111;color:#fff;border-radius:6px;padding:6px 10px;opacity:.8}</style></head>
+<body>
+<div id="dc-root"><div class="sc-host" data-sc-name="EvidencePhone"><div data-dc-tpl="4" data-theme="light" class="sb-root shell" style="width: 390px; height: 844px;"><div data-dc-tpl="5" style="display: flex; flex-direction: column; height: 100%; background: var(--bg);"><header data-dc-tpl="6" class="phone-bar"><a data-dc-tpl="7" href="PhoneInbox.html" class="btn ib" aria-label="Back" style="width: 44px; height: 44px;"><div class="sc-host-x" data-dc-tpl="8" style="display: contents;"><svg width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"></path></svg></div></a><h1 data-dc-tpl="9" class="h" style="font-size: 17px; font-weight: 600; margin: 0px; flex-grow: 1;">EXP-0133 evidence</h1></header><div data-dc-tpl="10" style="flex-grow: 1; overflow: hidden; display: flex; flex-direction: column;"><div data-dc-tpl="11" class="banner review" style="padding: 10px 16px; line-height: 18px;"><div class="sc-host-x" data-dc-tpl="12" style="display: contents;"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"></rect><path d="M5.5 7V5a2.5 2.5 0 015 0v2"></path></svg></div><span data-dc-tpl="13"><b data-dc-tpl="14" style="font-weight: 600;">Submitted evidence.</b> Version 1, signed 19 Sep by Gareth P. and Mei L. It will always read like this.</span></div><div data-dc-tpl="15" style="padding: 14px 16px; display: flex; flex-direction: column; gap: 12px;"><div data-dc-tpl="16" class="h" style="font-size: 17px; font-weight: 600;">Harvest timing: 48, 72 and 96 h</div><div class="sc-host-x" data-dc-tpl="17" style="display: contents;"><span class="status"><span class="dot st-ok" aria-hidden="true"></span>Hash verified 25 Sep 06:00</span></div><div data-dc-tpl="18" class="notice warn" style="line-height: 18px;">Live data has moved on since signing. The conclusion is unchanged; cited numbers differ by up to 3 %.</div><div data-dc-tpl="19" class="muted" style="font-size: 12px; font-weight: 600;">3 differences from live</div></div><div data-dc-tpl="20" class="row-l" style="flex-direction: column; align-items: stretch; gap: 4px; min-height: 64px;"><span data-dc-tpl="21" style="font-weight: 500;">H96 genome titre</span><span data-dc-tpl="22" style="font-size: 13px;">Signed <div class="sc-host-x" data-dc-tpl="23" style="display: contents;"><span class="diff"><del>7.3 × 10¹⁰</del> <ins>7.1 × 10¹⁰</ins></span></div> now</span></div><div data-dc-tpl="24" class="row-l" style="flex-direction: column; align-items: stretch; gap: 4px; min-height: 64px;"><span data-dc-tpl="25" style="font-weight: 500;">Instrument name</span><span data-dc-tpl="26" style="font-size: 13px;">Signed <div class="sc-host-x" data-dc-tpl="27" style="display: contents;"><span class="diff"><del>Turbidimeter 2</del> <ins>Turbidimeter TB-02</ins></span></div> now</span></div><div data-dc-tpl="28" class="row-l" style="flex-direction: column; align-items: stretch; gap: 4px; min-height: 64px;"><span data-dc-tpl="29" style="font-weight: 500;">Comments</span><span data-dc-tpl="30" style="font-size: 13px;">Signed <div class="sc-host-x" data-dc-tpl="31" style="display: contents;"><span class="diff"><del>2</del> <ins>3</ins></span></div> now</span></div><div data-dc-tpl="32" style="padding: 16px; display: flex; flex-direction: column; gap: 8px; margin-top: auto; margin-bottom: 90px;"><div class="sc-host-x" data-dc-tpl="33" style="display: contents;"><a class="btn btn-l" href="NbSigned.html">Open live record</a></div><div class="sc-host-x" data-dc-tpl="34" style="display: contents;"><button class="btn btn-q btn-l" type="button">Create amendment on desktop</button></div></div></div><nav data-dc-tpl="35" class="phone-tabs" aria-label="Main" style="grid-template-columns: repeat(3, minmax(0px, 1fr));"><a data-dc-tpl="36" href="PhoneHome.html"><div class="sc-host-x" data-dc-tpl="37" style="display: contents;"><svg width="22" height="22" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="11" height="10" rx="1.5"></rect><path d="M2.5 7h11M5.5 2v3M10.5 2v3"></path></svg></div>Today</a><a data-dc-tpl="38" href="PhoneScan.html"><div class="sc-host-x" data-dc-tpl="39" style="display: contents;"><svg width="22" height="22" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 5.5v-3h3M10.5 2.5h3v3M13.5 10.5v3h-3M5.5 13.5h-3v-3M5 8h6"></path></svg></div>Scan</a><a data-dc-tpl="40" href="PhoneInbox.html" class="on" aria-current="page"><div class="sc-host-x" data-dc-tpl="41" style="display: contents;"><svg width="22" height="22" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h3.5l1 2h3l1-2H14M2 9l2-5.5h8L14 9v4.5H2z"></path></svg></div>Inbox</a></nav></div></div></div></div>
+
+
+
+<div class="sb-toolbar"><a href="../index.html" style="color:#fff">All boards</a> · <a href="#" style="color:#fff" onclick="document.querySelectorAll('[data-theme]').forEach(function(r){r.setAttribute('data-theme',r.getAttribute('data-theme')==='dark'?'light':'dark')});return false">Light / dark</a></div></body></html>

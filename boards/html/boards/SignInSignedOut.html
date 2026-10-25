@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><style>
+    .sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);
+      border:1px solid color-mix(in srgb,currentColor 50%,transparent);
+      border-radius:2px;box-sizing:border-box;overflow:hidden}
+    @keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}
+    html.sc-dc-streaming .sc-placeholder,
+    html.sc-dc-streaming .sc-interp.sc-missing{position:relative;
+      background:color-mix(in srgb,currentColor 5%,transparent);
+      border-color:transparent}
+    html.sc-dc-streaming .sc-placeholder::before,
+    html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';
+      position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);
+      background-size:400% 100%;animation:sc-shine 1.4s ease infinite}
+    html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,
+    html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;
+      background:color-mix(in srgb,currentColor 8%,transparent)}
+    .sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;
+      color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}
+    .sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;
+      vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);
+      border-radius:2px;box-sizing:border-box;color:transparent;
+      user-select:none}
+    .sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;
+      color:color-mix(in srgb,currentColor 50%,transparent);
+      background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;
+      padding:0 3px}
+    .sc-host.sc-has-error{position:relative}
+    .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
+      padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
+      border-radius:4px;white-space:pre-wrap;pointer-events:none}
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+       in sync until dc-runtime regains a build step. */
+    @media print {
+      @page { margin: 0.5cm; }
+      figure, table { break-inside: avoid; }
+      #dc-root, #dc-root > .sc-host { height: auto; }
+      *, *::before, *::after {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+        backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+        animation-delay: -99s !important; animation-duration: .001s !important;
+        animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+        animation-play-state: running !important; transition-duration: 0s !important;
+      }
+    }
+  </style>
+<meta charset="utf-8">
+<title>Sign in, signed out</title>
+<style>x-dc{display:none!important}</style>
+<link rel="stylesheet" href="../ds/sheetbase/components/bundle.css">
+
+<style data-dc-tpl="3">
+body{margin:0;background:var(--bg)}
+
+</style><link rel="stylesheet" href="../fonts/inter/400.css"><link rel="stylesheet" href="../fonts/inter/500.css"><link rel="stylesheet" href="../fonts/inter/600.css"><link rel="stylesheet" href="../fonts/instrument-sans/500.css"><link rel="stylesheet" href="../fonts/instrument-sans/600.css"><link rel="stylesheet" href="../fonts/jetbrains-mono/400.css"><link rel="stylesheet" href="../fonts/jetbrains-mono/500.css"><style>.sb-toolbar{position:fixed;right:12px;bottom:12px;z-index:9999;font:12px system-ui;background:#111;color:#fff;border-radius:6px;padding:6px 10px;opacity:.8}</style></head>
+<body>
+<div id="dc-root"><div class="sc-host" data-sc-name="SignInSignedOut"><div data-dc-tpl="4" data-theme="light" class="sb-root shell" style="width: 1440px; height: 900px;"><div data-dc-tpl="5" style="height: 100%; display: flex; flex-direction: column; background: var(--surface-muted);"><main data-dc-tpl="6" id="main" style="flex: 1 1 0%; display: flex; flex-direction: column; align-items: center; padding: 108px 16px 32px;"><div data-dc-tpl="7" style="width: 400px; display: flex; flex-direction: column; gap: 20px;"><div data-dc-tpl="8" class="h" style="display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 600;"><svg data-dc-tpl="9" width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect data-dc-tpl="10" x="2.5" y="2.5" width="15" height="15" rx="3"></rect><path data-dc-tpl="11" d="M2.5 8h15M8 8v9.5"></path></svg>Sheetbase</div><section data-dc-tpl="12" style="display: flex; flex-direction: column; gap: 16px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); padding: 24px; box-shadow: 0 1px 2px var(--border-subtle);"><div data-dc-tpl="13" style="display: flex; flex-direction: column; gap: 4px;"><span data-dc-tpl="14" class="muted" style="font-size: 12px;">Process Development · Stevenage site</span><h1 data-dc-tpl="15" class="page-title" style="line-height: 26px;">You’re signed out</h1></div><div data-dc-tpl="16" class="notice info" style="display: flex; gap: 10px; align-items: center; line-height: 18px;"><span data-dc-tpl="17" style="display: inline-flex; flex-shrink: 0;"><div class="sc-host-x" data-dc-tpl="18" style="display: contents;"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="5.5"></circle><path d="M8 5v3.2l2 1.3"></path></svg></div></span><span data-dc-tpl="19" style="flex-grow: 1;">You were signed out after 30 minutes of inactivity. Unsaved changes in open sheets are kept as drafts.</span></div><div data-dc-tpl="20" style="display: flex; flex-direction: column; gap: 8px;"><div class="sc-host-x" data-dc-tpl="21" style="display: contents;"><a class="btn btn-p btn-l" href="Main.html" style="width: 100%; height: 44px; justify-content: center; font-size: 15px; border-radius: 8px;"><svg data-dc-tpl="22" width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect data-dc-tpl="23" width="6.2" height="6.2"></rect><rect data-dc-tpl="24" x="7.8" width="6.2" height="6.2"></rect><rect data-dc-tpl="25" y="7.8" width="6.2" height="6.2"></rect><rect data-dc-tpl="26" x="7.8" y="7.8" width="6.2" height="6.2"></rect></svg>Continue with Microsoft</a></div><p data-dc-tpl="27" class="muted" style="margin: 0px; text-align: center; font-size: 12px;">Use your company account (name@cdmo.example).</p></div><div data-dc-tpl="28" style="display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--border-subtle); padding-top: 12px;"><div class="sc-host-x" data-dc-tpl="29" style="display: contents;"><button class="btn btn-q" type="button" style="margin-left: -10px; height: 32px;">Sign in with email and password</button></div></div></section><p data-dc-tpl="30" class="muted" style="margin: 0px; font-size: 12px; line-height: 18px;">Sessions end after 30 minutes without activity. Signing a record always asks for your password again.</p></div></main><footer data-dc-tpl="31" class="muted" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 12px; border-top: 1px solid var(--border); padding: 12px 16px; font-size: 12px; line-height: 17px;"><span data-dc-tpl="32">Sheetbase <span data-dc-tpl="33" class="mono">3.4.0</span> · Validated release</span><span data-dc-tpl="34" aria-hidden="true">·</span><span data-dc-tpl="35">21 CFR Part 11 / EU GMP Annex 11 controlled system</span><span data-dc-tpl="36" aria-hidden="true">·</span><span data-dc-tpl="37">Authorised users only; activity is recorded</span><span data-dc-tpl="38" aria-hidden="true">·</span><a data-dc-tpl="39" href="#">Privacy notice</a></footer></div></div></div></div>
+
+
+
+<div class="sb-toolbar"><a href="../index.html" style="color:#fff">All boards</a> · <a href="#" style="color:#fff" onclick="document.querySelectorAll('[data-theme]').forEach(function(r){r.setAttribute('data-theme',r.getAttribute('data-theme')==='dark'?'light':'dark')});return false">Light / dark</a></div></body></html>

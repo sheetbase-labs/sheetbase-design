@@ -22,6 +22,8 @@ For an agent working on Sheetbase UI:
 
 ## Repository layout
 
+The [board reference exports](./boards/README.md) include a [browsable HTML index](./boards/html/index.html) and matching light/dark screenshots. They are design snapshots, not evidence of implemented behavior.
+
 ```text
 .
 ├── design.md
